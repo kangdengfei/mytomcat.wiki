@@ -6,7 +6,7 @@ public class UserService implements IUserService{
   
 }
 ```
-####使用Autowired自动注入一个Bean
+#### 使用Autowired自动注入一个Bean
 ```
 @Bean
 @Controller(path = "/student")
